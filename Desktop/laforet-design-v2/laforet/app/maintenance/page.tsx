@@ -31,17 +31,6 @@ export default function MaintenancePage() {
             빠른 시간 내에 정상적으로 찾아뵙겠습니다.
           </p>
         </div>
-
-        <div className="h-px w-16 bg-[var(--gold)]" />
-
-        <div className="space-y-1 text-sm text-muted-foreground">
-          <p>문의사항은 아래 연락처로 연락 주시기 바랍니다.</p>
-          <p className="text-foreground font-medium">
-            <a href="tel:010-4901-0314" className="hover:text-[var(--gold)] transition-colors">
-              010-4901-0314
-            </a>
-          </p>
-        </div>
       </div>
     </main>
   )
